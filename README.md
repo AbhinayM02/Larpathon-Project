@@ -1,4 +1,4 @@
-# Four Years, One Backlog
+# Campus: The first semester
 
 > *“Not every engineering journey is about becoming the topper. Sometimes, it’s about surviving together.”*
 
